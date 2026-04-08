@@ -76,9 +76,11 @@
         ]
       }
     ],
+
+    
     "history": [
       {
-        "year": 2024,
+        "year": 2021,
         "income": 3,
         "expenses": 0,
         "taxes": 0,
